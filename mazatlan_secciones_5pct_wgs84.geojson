@@ -1,0 +1,78 @@
+{
+  "type": "FeatureCollection",
+  "name": "placeholder_mazatlan_secciones",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "seccion": 2756,
+        "distrito_l": 22,
+        "municipio": 12,
+        "tipo": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -106.40978,
+              23.24204
+            ],
+            [
+              -106.40751,
+              23.24155
+            ],
+            [
+              -106.4077,
+              23.24075
+            ],
+            [
+              -106.40999,
+              23.24125
+            ],
+            [
+              -106.40978,
+              23.24204
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "seccion": 2757,
+        "distrito_l": 22,
+        "municipio": 12,
+        "tipo": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -106.40999,
+              23.24125
+            ],
+            [
+              -106.4077,
+              23.24075
+            ],
+            [
+              -106.40791,
+              23.23996
+            ],
+            [
+              -106.41019,
+              23.24046
+            ],
+            [
+              -106.40999,
+              23.24125
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

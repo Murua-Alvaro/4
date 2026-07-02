@@ -1,0 +1,35 @@
+{
+  "2628": {
+    "distrito_l": "23",
+    "total_aspirantes": 0,
+    "semaforo": "Rojo",
+    "color": "#E53935",
+    "rango_edad_principal": "Sin datos",
+    "edad_18_29": 0,
+    "edad_30_44": 0,
+    "edad_45_59": 0,
+    "edad_60_mas": 0
+  },
+  "2756": {
+    "distrito_l": "22",
+    "total_aspirantes": 14,
+    "semaforo": "Amarillo",
+    "color": "#FBC02D",
+    "rango_edad_principal": "18 a 29",
+    "edad_18_29": 8,
+    "edad_30_44": 4,
+    "edad_45_59": 2,
+    "edad_60_mas": 0
+  },
+  "2757": {
+    "distrito_l": "22",
+    "total_aspirantes": 24,
+    "semaforo": "Verde",
+    "color": "#43A047",
+    "rango_edad_principal": "30 a 44",
+    "edad_18_29": 6,
+    "edad_30_44": 10,
+    "edad_45_59": 5,
+    "edad_60_mas": 3
+  }
+}
